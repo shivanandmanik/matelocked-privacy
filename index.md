@@ -1,17 +1,61 @@
 # MateLocked privacy policy
 
-Last updated: 23 December 2026
+Last updated: 25 December 2026. Applies to version 0.5 and later.
 
-MateLocked does not collect or share your data. It has no servers, ads or analytics, and it does not have permission to use the internet.
+MateLocked limits the apps and websites you choose, and lets friends you pick ("mates") approve extra time. It needs an account for this. It has no ads or analytics, and we never sell your data.
 
-**What it accesses.** With your agreement, MateLocked uses Android's accessibility service to see which app is on screen and to read the address bar in your browser. It uses this only to count time and to block the apps and websites you chose. It does not keep a history of the pages you visit.
+## What stays on your phone
 
-**Camera.** MateLocked uses the camera only while you scan a friend's QR code. It does not save pictures.
+With your agreement, MateLocked uses Android's accessibility service to see which app is on screen and to read the address bar in your browser. It uses this only to count time and to block the apps and websites you chose. It does not keep a history of the pages you visit.
 
-**What it stores.** Your rules, time used in the current day or hour, your friends' names and pairing keys, and your own pairing key are stored on your phone only.
+MateLocked also reads the list of apps on your phone, so you can pick which to lock and so it can recognise browsers and apps that must not be locked. That list stays on your phone.
 
-**What you share.** If you tap "Share code", the message goes through the app you pick, to the person you pick.
+Your list of locks and the time used in the current day or hour are kept on your phone. We never receive them, except for the single lock in a request you send, described below.
 
-**Deleting your data.** Uninstalling MateLocked, or clearing its storage in Android settings, deletes everything it stored.
+## What our server keeps
 
-**Contact.** shivanand.devapps@gmail.com
+- **Your account:** your Google account's ID and name, the username you choose, and when you joined. Google's sign-in message also contains your email address and profile picture link. We use that message only to check it's you, and don't store the email address or picture.
+- **Your passcode:** your phone sends it to our server to be checked. We store it only in a scrambled form (a keyed hash), never the passcode itself, with the number of wrong tries, any waiting time and when it was last reset.
+- **Your mates:** who your mates are, and whether you've ever had one.
+- **Your requests:** who sent it, who it's for, the answer and the times. A request about a lock also contains the app or website, its limit and the change you want. A request for extra time adds how many minutes you've used in the current day or hour.
+- **Your phone's connection:** a sign-in key (scrambled), when you last signed in, and a Firebase installation ID, used to send notifications to your phone. Google's Firebase creates this ID when you first open the app, before you sign in.
+
+We use this only to run MateLocked: to sign you in, connect you with your mates, and deliver requests and answers.
+
+## Who can see it
+
+- **Mates:** your name, your username, when you last reset your passcode, and the requests and answers you send them. They never see your other locks or other usage.
+- **People you invite as mates:** your name and username. Someone who types your exact username can send you an invitation, but doesn't see your name unless you accept.
+- **Companies that run parts of the service for us:** Cloudflare hosts our server and database. Google provides sign-in and notifications (Firebase Cloud Messaging). Like any internet service, they handle technical data such as your IP address. Notifications sent through Google contain no names, apps or websites.
+
+We share data with nobody else, unless the law requires it.
+
+## How long we keep it
+
+- Requests are deleted about 30 days after they were sent.
+- Everything else is kept until it is replaced or removed, for example when you stop being mates, or until you delete your account.
+- Deleted data can remain in Cloudflare's database backups for up to 7 days.
+- Google may keep the Firebase installation ID after you delete your account. We delete our copy, so we can no longer link it to you.
+
+## Security
+
+Data is encrypted while it travels between your phone and our server.
+
+## Deleting your account and data
+
+- **In the app:** My Mates > Delete account.
+- **Without the app:** [delete your account on the web](https://api.matelocked.workers.dev/delete-account).
+
+Both delete your account, mates and requests from our server straight away. Your mates are told that you're no longer their mate. Uninstalling MateLocked deletes what is on your phone, but not your account.
+
+## Children
+
+MateLocked is for people aged 18 and over.
+
+## Changes
+
+If this policy changes, we'll update this page and the date at the top.
+
+## Contact
+
+shivanand.devapps@gmail.com
