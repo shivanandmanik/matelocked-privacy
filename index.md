@@ -1,6 +1,6 @@
 # MateLocked privacy policy
 
-Last updated: 25 December 2026. Applies to version 0.5 and later.
+Last updated: 27 December 2026. Applies to version 0.6 and later.
 
 MateLocked limits the apps and websites you choose, and lets friends you pick ("mates") approve extra time. It needs an account for this. It has no ads or analytics, and we never sell your data.
 
@@ -11,6 +11,10 @@ With your agreement, MateLocked uses Android's accessibility service to see whic
 MateLocked also reads the list of apps on your phone, so you can pick which to lock and so it can recognise browsers and apps that must not be locked. That list stays on your phone.
 
 Your list of locks and the time used in the current day or hour are kept on your phone. We never receive them, except for the single lock in a request you send, described below.
+
+If you turn on Usage access, MateLocked also reads your phone's own record of which apps were on screen and when, to show the Screen Time tab. It keeps the time per app and per hour for up to five weeks, on your phone only. This is optional, it is never sent to us or your mates, and you can turn it off in Android settings.
+
+For the question "Is this important?", your phone remembers when each app with a time limit was last on screen. This also stays on your phone.
 
 ## What our server keeps
 
@@ -24,7 +28,7 @@ We use this only to run MateLocked: to sign you in, connect you with your mates,
 
 ## Who can see it
 
-- **Mates:** your name, your username, when you last reset your passcode, and the requests and answers you send them. They never see your other locks or other usage.
+- **Mates:** your name, your username, when you last reset your passcode, and the requests and answers you send them. They can see past requests until those are deleted, even after you stop being mates. They never see your other locks or other usage.
 - **People you invite as mates:** your name and username. Someone who types your exact username can send you an invitation, but doesn't see your name unless you accept.
 - **Companies that run parts of the service for us:** Cloudflare hosts our server and database. Google provides sign-in and notifications (Firebase Cloud Messaging). Like any internet service, they handle technical data such as your IP address. Notifications sent through Google contain no names, apps or websites.
 
@@ -43,7 +47,7 @@ Data is encrypted while it travels between your phone and our server.
 
 ## Deleting your account and data
 
-- **In the app:** My Mates > Delete account.
+- **In the app:** Settings (the gear at the top) > Delete account.
 - **Without the app:** [delete your account on the web](https://api.matelocked.workers.dev/delete-account).
 
 Both delete your account, mates and requests from our server straight away. Your mates are told that you're no longer their mate. Uninstalling MateLocked deletes what is on your phone, but not your account.
