@@ -1,6 +1,6 @@
 # MateLocked privacy policy
 
-Last updated: 27 December 2026. Applies to version 0.6 and later.
+Last updated: 28 December 2026. Applies to version 0.6 and later.
 
 MateLocked limits the apps and websites you choose, and lets friends you pick ("mates") approve extra time. It needs an account for this. It has no ads or analytics, and we never sell your data.
 
@@ -12,7 +12,7 @@ MateLocked also reads the list of apps on your phone, so you can pick which to l
 
 Your list of locks and the time used in the current day or hour are kept on your phone. We never receive them, except for the single lock in a request you send, described below.
 
-If you turn on Usage access, MateLocked also reads your phone's own record of which apps were on screen and when, to show the Screen Time tab. It keeps the time per app and per hour for up to five weeks, on your phone only. This is optional, it is never sent to us or your mates, and you can turn it off in Android settings.
+If you turn on Usage access, MateLocked also reads your phone's own record of which apps were on screen and when, to show the Screen Time tab. If you agree, it also uses this record whenever blocking starts again after being off, for example because your phone stopped MateLocked, to count the time you spent in locked apps meanwhile. It keeps the time per app and per hour for up to five weeks, on your phone only. This is optional, and you can turn it off in Android settings. The record itself is never sent to us or your mates. Minutes counted from it become part of the time used on a lock, which a mate sees if you ask for extra time.
 
 For the question "Is this important?", your phone remembers when each app with a time limit was last on screen. This also stays on your phone.
 
